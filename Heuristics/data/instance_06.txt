@@ -1,0 +1,14 @@
+number of jobs, number of machines, initial seed, upper bound and lower bound :
+                    12           5    1580016184         791         748
+processing times :
+  64  13  42  80  83  84  25  39  70  53  98   2
+  61  21   9  35   3  40  89  52  29  43  42  54
+  61  34  51  36  15   8  75  76  55   6  98  42
+  31  95  30  77  37  48  89  93  57  62  52  30
+   5  46  18  84  40  24  76  41  64  81  31  69
+optimal sequence (1-indexed) :
+ 2 12 10 4 8 7 9 11 1 5 6 3
+optimal makespan :
+ 787
+certificate :
+ B&B queue fully emptied — proven optimal

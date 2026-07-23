@@ -1,0 +1,10 @@
+Instance,Seed,Jobs,Machines,NEH UB,LB2 root,Gap (UB-LB),Optimal Cmax,Certified,Nodes visited,B&B time (s),Sequence
+instance_01,1405681632,12,5,822,772,50,797,YES — queue fully emptied,547,0.1846,12 4 10 8 3 1 11 6 2 5 7 9
+instance_02,1497586439,12,5,844,749,95,825,YES — queue fully emptied,2127,0.6635,10 1 8 9 4 7 5 11 6 12 3 2
+instance_03,202244314,12,5,886,790,96,874,YES — queue fully emptied,154,0.0696,10 3 12 11 5 9 8 4 7 6 2 1
+instance_04,1130604998,12,5,841,706,135,801,YES — queue fully emptied,3237,1.4232,8 11 12 4 10 9 1 7 5 3 6 2
+instance_05,2095133046,12,5,880,815,65,843,YES — queue fully emptied,109,0.0426,3 6 7 4 8 12 1 10 9 2 5 11
+instance_06,1580016184,12,5,791,748,43,787,YES — queue fully emptied,7355,2.5337,2 12 10 4 8 7 9 11 1 5 6 3
+instance_07,1634535063,12,5,904,804,100,863,YES — queue fully emptied,3522,1.7399,9 1 7 3 2 5 12 4 8 6 10 11
+instance_08,1540770720,12,5,893,823,70,866,YES — queue fully emptied,639,0.2575,7 12 11 2 8 5 4 1 3 6 9 10
+instance_09,1688060241,12,5,822,746,76,807,YES — queue fully emptied,290,0.1292,5 2 12 9 11 6 10 4 3 8 1 7
